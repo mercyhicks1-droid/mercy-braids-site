@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book an Appointment</title>
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      padding-top: 40px;
+    }
+
+    input, textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+      font-size: 16px;
+    }
+
+    input[type="submit"] {
+      background-color: #ff66cc;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    a {
+      color: #ff66cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Book an Appointment</h1>
+    <p>Please fill out the form below. Your booking request will be emailed directly to me.</p>
+
+    <form action="mailto:Mercyhicks1@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Full Name" required><br>
+      <input type="text" name="Phone Number" placeholder="Your Phone Number" required><br>
+      <textarea name="Message" rows="5" placeholder="What style would you like?"></textarea><br>
+      <input type="submit" value="Send Booking Request">
+    </form>
+
+    <p><a href="mercy.html">Return to Home Page</a></p>
+
+  </div>
+
+</body>
+</html>
